@@ -44,8 +44,8 @@ streamlit run app.py
 │   │   └── xe_khach-xe_dua-duong_sat-thu_phi.csv
 │   ├── TH3 CS214.Q11 - Báo cáo kết quả.docx
 │   └── TH3 CS214.Q11 - Báo cáo kỹ thuật.docx
-├── Thông tin/
-├── Tài liệu tham khảo/
+├── Thong_tin/
+├── Tai_lieu_tham_khao/
 ├── requirements.txt
 ├── .gitignore
 └── README.md
