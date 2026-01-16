@@ -1,0 +1,13 @@
+ID,Nhom_Hanh_Vi,Doi_Tuong,Noi_Dung_Loi,Muc_Phat_Cu,Muc_Phat_Moi,Hinh_Phat_Bo_Sung,Can_Cu_Phap_Ly,Tu_Khoa
+XK_23_02_a,Vận tải khách,Xe khách,Chở quá từ 02 người trở lên trên xe 9 chỗ; quá 03 người trên xe 10-15 chỗ (Phạt trên mỗi người thừa),400.000 - 600.000,400.000 - 600.000,Buộc bố trí xe khác,NĐ100 Đ23-K2-đa,"chở quá người, nhồi nhét khách"
+XK_23_04_a,Vận tải khách,Xe khách,Chở quá từ 03 người trở lên trên xe 16-30 chỗ; quá 04 người trên xe trên 30 chỗ (Phạt trên mỗi người thừa),1.000.000 - 2.000.000,1.000.000 - 2.000.000,Buộc bố trí xe khác,NĐ100 Đ23-K4-đa,"xe khách quá tải, xe giường nằm quá người"
+XK_23_05_n,Vận tải khách,Xe khách,Đón trả khách trên đường cao tốc,5.000.000 - 7.000.000,10.000.000 - 12.000.000,Tước GPLX 02-04 tháng,NĐ123 Sửa đổi Đ23,"đón khách cao tốc, bắt khách dọc đường"
+XK_23_06_d,Vận tải khách,Xe khách,Điều khiển xe chở hành khách không có hoặc không gắn phù hiệu (biển hiệu) theo quy định,5.000.000 - 7.000.000,6.000.000 - 8.000.000,Tước GPLX 01-03 tháng,NĐ100 Đ23-K6-đđ + NĐ123,"xe dù, không phù hiệu, xe hợp đồng trá hình"
+XK_23_07_a,Taxi,Taxi,Không sử dụng đồng hồ tính tiền (đối với taxi tính tiền) hoặc tính tiền sai,600.000 - 800.000,600.000 - 800.000,Không,NĐ100 Đ23-K3-đi,"taxi không đồng hồ, taxi dù"
+DX_34_01_a,Đua xe,Cá nhân,Tụ tập để cổ vũ kích động hành vi điều khiển xe chạy quá tốc độ quy định lạng lách,1.000.000 - 2.000.000,1.000.000 - 2.000.000,Không,NĐ100 Đ34-K1,"cổ vũ đua xe, đi bão"
+DX_34_02_a,Đua xe,Xe máy,Đua xe mô tô xe gắn máy xe máy điện trái phép,7.000.000 - 8.000.000,10.000.000 - 15.000.000,Tước GPLX 03-05 tháng + Tịch thu xe,NĐ123 Sửa đổi Đ34,"đua xe máy, đua xe trái phép"
+DX_34_03_a,Đua xe,Ô tô,Đua xe ô tô trái phép,8.000.000 - 10.000.000,20.000.000 - 25.000.000,Tước GPLX 03-05 tháng + Tịch thu xe,NĐ123 Sửa đổi Đ34,"đua xe ô tô"
+MK_07_02_a,Quy tắc,Máy kéo,Đi vào đường cao tốc (Máy kéo, xe máy chuyên dùng),3.000.000 - 5.000.000,10.000.000 - 12.000.000,Tước GPLX 05-07 tháng,NĐ123 Sửa đổi Đ7,"máy kéo lên cao tốc, xe công trình"
+MK_07_03_a,Môi trường,Máy kéo,Để dầu nhờn hóa chất rơi vãi xuống đường bộ,2.000.000 - 3.000.000,2.000.000 - 3.000.000,Không,NĐ100 Đ7-K3-đa,"chảy dầu ra đường"
+DS_47_02_a,Đường sắt,Tất cả,Vượt rào chắn đường ngang khi chắn đang dịch chuyển hoặc đã đóng,3.000.000 - 5.000.000,4.000.000 - 6.000.000,Tước GPLX 01-03 tháng,NĐ123 Sửa đổi Đ47,"vượt rào chắn tàu hỏa, vượt đường tàu"
+TP_05_04_c,Thu phí,Ô tô,Điều khiển xe không đủ điều kiện (chưa dán thẻ/không đủ tiền) đi vào làn thu phí không dừng (ETC),1.000.000 - 2.000.000,2.000.000 - 3.000.000,Tước GPLX 01-03 tháng,NĐ123 Sửa đổi Đ5,"trốn trạm thu phí, đi sai làn ETC, tài khoản hết tiền"

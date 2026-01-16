@@ -1,0 +1,10 @@
+ID,Nhom_Hanh_Vi,Doi_Tuong,Noi_Dung_Loi,Muc_Phat_Cu,Muc_Phat_Moi,Hinh_Phat_Bo_Sung,Can_Cu_Phap_Ly,Tu_Khoa
+XT_24_02_a,Quá tải,Xe tải,Chở hàng vượt trọng tải cho phép từ 10% đến 30%,800.000 - 1.000.000,800.000 - 1.000.000,Hạ tải,NĐ100 Đ24-K2-đa,"quá tải nhẹ"
+XT_24_05_a,Quá tải,Xe tải,Chở hàng vượt trọng tải cho phép từ 30% đến 50%,3.000.000 - 5.000.000,4.000.000 - 6.000.000,Tước GPLX 01-03 tháng,NĐ123 Sửa đổi Đ24,"quá tải trung bình"
+XT_24_09_a,Quá tải,Xe tải,Chở hàng vượt trọng tải cho phép trên 150%,8.000.000 - 12.000.000,40.000.000 - 50.000.000,Tước GPLX 03-05 tháng,NĐ123 Sửa đổi Đ24,"quá tải nặng, sập cầu"
+XT_24_02_b,Vệ sinh,Xe tải,Chở hàng rời vật liệu xây dựng để rơi vãi,1.000.000 - 3.000.000,2.000.000 - 4.000.000,Dọn vệ sinh,NĐ123 Sửa đổi Đ20,"rơi vãi, làm bẩn đường"
+XD_08_01_a,Quy tắc,Xe đạp,Đi không đúng phần đường làn đường quy định,80.000 - 100.000,80.000 - 100.000,Không,NĐ100 Đ8-K1-đa,"xe đạp sai làn"
+XD_08_01_k,Chở người,Xe đạp,Chở quá số người quy định (trừ người bệnh, trẻ em <7 tuổi),80.000 - 100.000,80.000 - 100.000,Không,NĐ100 Đ8-K1-đk,"xe đạp kẹp 3"
+XD_08_03_e,Nồng độ cồn,Xe đạp,Điều khiển xe đạp mà trong máu có nồng độ cồn (bất kể mức nào),400.000 - 600.000,400.000 - 600.000,Không,NĐ100 Đ8-K3-đe,"xe đạp say xỉn"
+DB_09_02_a,Cao tốc,Người đi bộ,Đi vào đường cao tốc (trừ người làm nhiệm vụ),100.000 - 200.000,100.000 - 200.000,Không,NĐ100 Đ9-K2-đa,"đi bộ lên cao tốc"
+DB_09_02_b,An toàn,Người đi bộ,Đu bám vào phương tiện giao thông đang chạy,100.000 - 200.000,100.000 - 200.000,Không,NĐ100 Đ9-K2-đb,"đu bám xe"
