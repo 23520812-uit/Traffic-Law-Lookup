@@ -23,7 +23,7 @@ pip install -r requirements.txt
 ## Chạy ứng dụng
 
 ```bash
-cd "Bài làm/Chương trình"
+cd "Bai_lam/Chuong_trinh"
 streamlit run app.py
 ```
 
@@ -33,8 +33,8 @@ streamlit run app.py
 
 ```
 [TH3] - Nhóm 7/
-├── Bài làm/
-│   ├── Chương trình/
+├── Bai_lam/
+│   ├── Chuong_trinh/
 │   │   └── app.py                              # Streamlit app
 │   ├── Dataset/
 │   │   ├── oto.csv
@@ -50,13 +50,6 @@ streamlit run app.py
 ├── .gitignore
 └── README.md
 ```
-
-## Deploy lên Streamlit Cloud
-
-1. Push code lên GitHub
-2. Truy cập [share.streamlit.io](https://share.streamlit.io)
-3. Chọn repository và file `Bài làm/Chương trình/app.py`
-4. Deploy
 
 ## Thông tin
 
